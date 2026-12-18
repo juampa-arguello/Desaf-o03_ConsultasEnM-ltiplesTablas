@@ -45,7 +45,7 @@ Un usuario puede escribir varios posts y comentarios. Cada post puede tener vari
 
 ## Cómo ejecutar el desafío
 
-La base de datos se llama `desafio3_juan_arguello_483`.
+La base de datos se llama `desafio_JuanArguello_123`.
 
 ### Desde pgAdmin 4
 
