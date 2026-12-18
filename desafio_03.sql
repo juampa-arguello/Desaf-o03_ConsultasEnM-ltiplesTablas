@@ -8,9 +8,9 @@
 -- abrir Query Tool en la nueva base y ejecutar desde CREATE TABLE.
 -- El comando \c es exclusivo de psql: no ejecutarlo en Query Tool.
 
-CREATE DATABASE desafio3_juan_arguello_483;
+CREATE DATABASE desafio_JuanArguello_123;
 
-\c desafio3_juan_arguello_483
+\c desafio_JuanArguello_123
 
 -- Creación de la tabla usuarios
 CREATE TABLE usuarios (
